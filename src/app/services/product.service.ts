@@ -15,7 +15,9 @@ export class ProductService {
         description: 'Um smartphone potente para jogos',
         price: 3500,
         launchDate: new Date('2023-01-15'),
-        available: true
+        available: true,
+        onSale: true,
+        discount: 0.15
       },
       {
         id: 2,
@@ -23,7 +25,9 @@ export class ProductService {
         description: 'Leve e poderoso para o dia a dia',
         price: 5200,
         launchDate: new Date('2023-03-20'),
-        available: false
+        available: false,
+        onSale: false,
+        discount: 0
       },
       {
         id: 3,
@@ -31,7 +35,9 @@ export class ProductService {
         description: 'Som de alta qualidade sem fios',
         price: 450,
         launchDate: new Date('2023-05-10'),
-        available: true
+        available: true,
+        onSale: true,
+        discount: 0.10
       }
     ];
   }

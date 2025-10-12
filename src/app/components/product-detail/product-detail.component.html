@@ -1,7 +1,16 @@
 <div>
-  <h3>{{ product.name | uppercase }}</h3>
+  <h3>{{ product.name | uppercase }} <span style="color: red;">{{ product.onSale | onSale }}</span></h3>
   <p>{{ product.description }}</p>
-  <p>Preço: <strong>{{ product.price | currency:'BRL' }}</strong></p>
+  
+  @if (product.onSale) {
+    <p>Preço:
+      <strong style="text-decoration: line-through;">{{ product.price | currency:'BRL' }}</strong>
+      <strong style="color: green; margin-left: 10px;">{{ discountedPrice | currency:'BRL' }}</strong>
+    </p>
+  } @else {
+    <p>Preço: <strong>{{ product.price | currency:'BRL' }}</strong></p>
+  }
+
   <p>Data de Lançamento: {{ product.launchDate | date:'dd/MM/yyyy' }}</p>
   <p>Status: {{ product.available | availability }}</p>
 </div>

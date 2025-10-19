@@ -1,0 +1,29 @@
+<h2>Carrinho de Compras</h2>
+
+@if (cartItems$ | async; as items) {
+  @if (items.length > 0) {
+    <table class="table">
+      <thead>
+        <tr>
+          <th>Produto</th>
+          <th>Preço</th>
+          <th>Ações</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (item of items; track item.id) {
+          <tr>
+            <td>{{ item.title }}</td>
+            <td>{{ item.price | currency:'BRL' }}</td>
+            <td>
+              <button (click)="removeItem(item.id)" class="btn btn-danger btn-sm">Remover</button>
+            </td>
+          </tr>
+        }
+      </tbody>
+    </table>
+    <button (click)="clearCart()" class="btn btn-warning mt-3">Limpar Carrinho</button>
+  } @else {
+    <p>O seu carrinho está vazio.</p>
+  }
+}

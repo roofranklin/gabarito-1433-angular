@@ -1,4 +1,9 @@
-<h2>Nossos Produtos</h2>
+<app-category-list (categorySelected)="onCategorySelected($event)"></app-category-list>
+<div class="d-flex justify-content-between align-items-center mt-4">
+  <h2>Nossos Produtos</h2>
+  <button class="btn btn-secondary" (click)="loadProducts()">Ver Todos os Produtos</button>
+</div>
+<hr>
 <div class="row row-cols-1 row-cols-md-3 g-4">
   @for (product of products; track product.id) {
     <div class="col">

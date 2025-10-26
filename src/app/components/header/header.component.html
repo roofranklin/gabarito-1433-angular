@@ -1,4 +1,7 @@
-<header class="bg-dark text-white p-3 header-container">
+<header class="bg-dark text-white p-3 d-flex justify-content-between align-items-center">
   <h1>Nossa Loja Online</h1>
-  <app-cart-status></app-cart-status>
+  <div class="d-flex align-items-center">
+    <app-cart-status></app-cart-status>
+    <a routerLink="/cart" class="btn btn-primary ms-3">Ver Carrinho</a>
+  </div>
 </header>

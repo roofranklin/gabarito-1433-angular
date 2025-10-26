@@ -1,10 +1,12 @@
 import { Component } from '@angular/core';
+import { CartStatusComponent } from '../cart-status/cart-status.component';
 
 @Component({
   selector: 'app-header',
-  imports: [],
+  imports: [CartStatusComponent],
   templateUrl: './header.component.html',
-  styleUrl: './header.component.css'
+  styleUrl: './header.component.css',
+  standalone: true,
 })
 export class HeaderComponent {
 

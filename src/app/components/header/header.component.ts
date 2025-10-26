@@ -4,10 +4,10 @@ import { CartStatusComponent } from '../cart-status/cart-status.component';
 
 @Component({
   selector: 'app-header',
-  standalone: true,
   imports: [RouterLink, CartStatusComponent],
   templateUrl: './header.component.html',
-  styleUrl: './header.component.css'
+  styleUrl: './header.component.css',
+  standalone: true,
 })
 export class HeaderComponent {
 

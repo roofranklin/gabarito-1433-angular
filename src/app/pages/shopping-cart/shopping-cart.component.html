@@ -23,6 +23,7 @@
       </tbody>
     </table>
     <button (click)="clearCart()" class="btn btn-warning mt-3">Limpar Carrinho</button>
+    <button [routerLink]="['/checkout']" class="btn btn-primary mt-3 ms-2">Ir para Pagamento</button>
   } @else {
     <p>O seu carrinho está vazio.</p>
   }

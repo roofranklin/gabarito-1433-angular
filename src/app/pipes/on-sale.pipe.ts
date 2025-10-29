@@ -6,8 +6,7 @@ import { Pipe, PipeTransform } from '@angular/core';
 })
 export class OnSalePipe implements PipeTransform {
 
-  transform(value: unknown, ...args: any[]): unknown {
-    const [ customText ] = args;
+  transform(value: unknown, customText?: string): string {
     return value ? (customText || 'EM PROMOÇÃO!') : '';
   }
 
